@@ -1,13 +1,14 @@
 All data collected by Kvæsitso itself are only stored locally and will never leave your device, unless you explicitly allow it.
 
 ## Collected data
-The following data will be collected:
+The following data will be collected by the launcher itself:
 - which apps you have installed
 - usage data about installed apps (how often/how frequently you launch each individual app)
 - your current location (for weather forecasts, if you enable auto location and grant location permission)
 - search result data such as calendar data, contacts and file metadata
 - media playback metadata
 - credentials for connected accounts
+- crash and error reports
 
 All these data are only stored locally on your device, in a protected area that cannot be accessed by other apps. You can delete them at any time by uninstalling the app or by clearing the app's data.
 
