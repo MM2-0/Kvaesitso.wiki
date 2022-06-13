@@ -23,24 +23,24 @@ The launcher does not send any crash reports automatically (even though they are
 Kvæsitso optionally integrates with a number of third party services which might collect data on their own:
 
 ### OpenWeatherMap
-When have OpenWeatherMap selected as weather provider,, Kvæsitso will periodically query OpenWeatherMap servers. If you have your location mode (settings > widgets > weather > automatic location) set to auto, your current location will be transmitted to OpenWeatherMap. If you have set it to manual, the manually selected location will be transmitted instead. The [OpenWeatherMap privacy policy](https://openweather.co.uk/privacy-policy) applies.
+If have OpenWeatherMap selected as weather provider,, Kvæsitso will periodically query OpenWeatherMap servers. If you have your location mode (settings > widgets > weather > automatic location) set to auto, your current location will be transmitted to OpenWeatherMap. If you have set it to manual, the manually selected location will be transmitted instead. The [OpenWeatherMap privacy policy](https://openweather.co.uk/privacy-policy) applies.
 
 ### Norwegian Meteorological Institute (Met.No)
-When have MET Norway selected as weather provider,, Kvæsitso will periodically query MET servers. If you have your location mode (settings > widgets > weather > automatic location) set to auto, your current location will be transmitted to OpenWeatherMap. If you have set it to manual, the manually selected location will be transmitted instead. The [MET privacy policy](https://www.met.no/en/About-us/privacy) applies.
+If have MET Norway selected as weather provider,, Kvæsitso will periodically query MET servers. If you have your location mode (settings > widgets > weather > automatic location) set to auto, your current location will be transmitted to OpenWeatherMap. If you have set it to manual, the manually selected location will be transmitted instead. The [MET privacy policy](https://www.met.no/en/About-us/privacy) applies.
 
 ### HERE
-When have HERE selected as weather provider, Kvæsitso will periodically query HERE servers. If you have your location mode (settings > widgets > weather > automatic location) set to auto, your current location will be transmitted to OpenWeatherMap. If you have set it to manual, the manually selected location will be transmitted instead. The [HERE End User Terms](https://legal.here.com/us-en/terms/here-end-user-terms) applies.
+If have HERE selected as weather provider, Kvæsitso will periodically query HERE servers. If you have your location mode (settings > widgets > weather > automatic location) set to auto, your current location will be transmitted to OpenWeatherMap. If you have set it to manual, the manually selected location will be transmitted instead. The [HERE End User Terms](https://legal.here.com/us-en/terms/here-end-user-terms) applies.
 
 ### Deutscher Wetterdienst / Brigh Sky
-Deutscher Wetterdienst forecast data are provided by the [Bright Sky API](https://brightsky.dev/). When have Deutscher Wetterdienst selected as weather provider,, Kvæsitso will periodically query Bright Sky servers. If you have your location mode (settings > widgets > weather > automatic location) set to auto, your current location will be transmitted to OpenWeatherMap. If you have set it to manual, the manually selected location will be transmitted instead.
+Deutscher Wetterdienst forecast data are provided by the [Bright Sky API](https://brightsky.dev/). If have Deutscher Wetterdienst selected as weather provider,, Kvæsitso will periodically query Bright Sky servers. If you have your location mode (settings > widgets > weather > automatic location) set to auto, your current location will be transmitted to OpenWeatherMap. If you have set it to manual, the manually selected location will be transmitted instead.
 ### Wikipedia
-You can optionally enable Wikipedia search to show search results from Wikipedia. When you have this feature enabled, your search requests will be sent to Wikipedia servers. The [Wikipedia privacy policy](https://foundation.wikimedia.org/wiki/Privacy_policy) applies.
+You can optionally enable Wikipedia search to show search results from Wikipedia. While you have this feature enabled, your search requests will be sent to Wikipedia servers. The [Wikipedia privacy policy](https://foundation.wikimedia.org/wiki/Privacy_policy) applies.
 
 ### Google
-You can optionally connect Kvæsitso with your Google account and enable Google Drive search. When you have this feature enabled, your search requests will be sent to Google servers. The [Google Drive terms of service](https://www.google.com/drive/terms-of-service/) and the [Google privacy policy](https://policies.google.com/privacy) apply.
+You can optionally connect Kvæsitso with your Google account and enable Google Drive search. While you have this feature enabled, your search requests will be sent to Google servers. The [Google Drive terms of service](https://www.google.com/drive/terms-of-service/) and the [Google privacy policy](https://policies.google.com/privacy) apply.
 
 ### Microsoft
-You can optionally connect Kvæsitso with your Microsoft account and enable OneDrive search. When you have this feature enabled, your search requests will be sent to Microsoft servers. The [Microsoft privacy policy](https://privacy.microsoft.com/privacy) applies.
+You can optionally connect Kvæsitso with your Microsoft account and enable OneDrive search. While you have this feature enabled, your search requests will be sent to Microsoft servers. The [Microsoft privacy policy](https://privacy.microsoft.com/privacy) applies.
 
 ### Nextcloud / Owncloud
-You can optionally connect Kvæsitso with a Nextcloud or Owncloud account and enable Nextcloud / Owncloud search. When you have this feature enabled, your search requests will be sent to the selected Nextcloud or Owncloud server. Depending on which hosting provider you use, additional terms might apply.
+You can optionally connect Kvæsitso with a Nextcloud or Owncloud account and enable Nextcloud / Owncloud search. While you have this feature enabled, your search requests will be sent to the selected Nextcloud or Owncloud server. Depending on which hosting provider you use, additional terms might apply.
