@@ -1,4 +1,4 @@
-All data collected by Kvæsitso itself are only stored locally and will never leave your device, unless you explicitly allow it.
+All data collected by Kvæsitso itself are only stored locally and will never leave your device, unless you explicitly allow it. Some 3rd party integrations might collect additional data if you enable them (see below).
 
 ## Collected data
 The following data will be collected by the launcher itself:
