@@ -42,4 +42,4 @@ You can optionally connect Kvæsitso with your Google account and enable Google 
 You can optionally connect Kvæsitso with your Microsoft account and enable OneDrive search. When you enable this feature, your search requests will be sent to Microsoft servers. The [Microsoft privacy policy](https://privacy.microsoft.com/privacy) applies.
 
 ### Nextcloud / Owncloud
-You can optionally connect Kvæsitso with a Nextcloud or Owncloud account and enable Nextcloud / Owncloud search. When you have this feature enabled, your search requests will be sent to the selected Nextcloud or Owncloud server. Depending on what Nextcloud / Owncloud server you use, additional terms might apply.
+You can optionally connect Kvæsitso with a Nextcloud or Owncloud account and enable Nextcloud / Owncloud search. When you have this feature enabled, your search requests will be sent to the selected Nextcloud or Owncloud server. Depending on which hosting provider you use, additional terms might apply.
