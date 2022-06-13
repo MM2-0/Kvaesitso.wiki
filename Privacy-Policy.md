@@ -34,13 +34,13 @@ When have HERE selected as weather provider, Kvæsitso will periodically query H
 ### Deutscher Wetterdienst / Brigh Sky
 Deutscher Wetterdienst forecast data are provided by the [Bright Sky API](https://brightsky.dev/). When have Deutscher Wetterdienst selected as weather provider,, Kvæsitso will periodically query Bright Sky servers. If you have your location mode (settings > widgets > weather > automatic location) set to auto, your current location will be transmitted to OpenWeatherMap. If you have set it to manual, the manually selected location will be transmitted instead.
 ### Wikipedia
-You can optionally enable Wikipedia search to show search results from Wikipedia. When you enable this feature, your search requests will be sent to Wikipedia servers. The [Wikipedia privacy policy](https://foundation.wikimedia.org/wiki/Privacy_policy) applies.
+You can optionally enable Wikipedia search to show search results from Wikipedia. When you have this feature enabled, your search requests will be sent to Wikipedia servers. The [Wikipedia privacy policy](https://foundation.wikimedia.org/wiki/Privacy_policy) applies.
 
 ### Google
-You can optionally connect Kvæsitso with your Google account and enable Google Drive search. When you enable this feature, your search requests will be sent to Google servers. The [Google Drive terms of service](https://www.google.com/drive/terms-of-service/) and the [Google privacy policy](https://policies.google.com/privacy) apply.
+You can optionally connect Kvæsitso with your Google account and enable Google Drive search. When you have this feature enabled, your search requests will be sent to Google servers. The [Google Drive terms of service](https://www.google.com/drive/terms-of-service/) and the [Google privacy policy](https://policies.google.com/privacy) apply.
 
 ### Microsoft
-You can optionally connect Kvæsitso with your Microsoft account and enable OneDrive search. When you enable this feature, your search requests will be sent to Microsoft servers. The [Microsoft privacy policy](https://privacy.microsoft.com/privacy) applies.
+You can optionally connect Kvæsitso with your Microsoft account and enable OneDrive search. When you have this feature enabled, your search requests will be sent to Microsoft servers. The [Microsoft privacy policy](https://privacy.microsoft.com/privacy) applies.
 
 ### Nextcloud / Owncloud
 You can optionally connect Kvæsitso with a Nextcloud or Owncloud account and enable Nextcloud / Owncloud search. When you have this feature enabled, your search requests will be sent to the selected Nextcloud or Owncloud server. Depending on which hosting provider you use, additional terms might apply.
